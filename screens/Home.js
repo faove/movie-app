@@ -1,4 +1,4 @@
-import { View, Text, ScrollView, FlatList, StatusBar } from 'react-native'
+import { View, Text, ScrollView, StatusBar } from 'react-native'
 import MoviesList from '../components/MoviesList'
 import Animes from '../components/Animes'
 import Series from '../components/Series'
