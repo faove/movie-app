@@ -30,9 +30,9 @@ const Detail = () => {
                 onReady={() => setLoading(false)}
             />
         </View>
-        <View className="flex-row justify-start mt-1">
-            <Icon name="star" type="ionicon" color="#dbe10b" className="ml-4"/>
-            <Text className="text-gray-300 font-bold text-2x1 mb-2">{content.rate}</Text>
+        <View className="flex-row justify-start mt-3">
+            <Icon name="star" type="ionicon" color="#dbe10b" className="ml-5"/>
+            <Text className="text-gray-300 font-bold text-2xl mb-4 ml-2">{content.rate}</Text>
         </View>
     </ScrollView>
   )
