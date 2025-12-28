@@ -17,8 +17,22 @@ const Detail = () => {
         </View>
         <View>
             <Text className="text-white text-2xl font-bold ml-4">Descripcion</Text>
-            <Text className="text-white text-sm ml-5">{content.description}</Text>
-            <Text className="text-white text-sm ml-5">Rating: {content.rate}</Text>
+            <Text className="text-gray-300 p-6 text-sm ml-5">{content.descripcion}</Text>
+        </View>
+        <View className="items-center justify-center relative">
+            {loading && (
+                <ActivityIndicator size="large" color="white" className="absolute" />
+            )}
+            <YoutubeIframe
+                videoId={content.video_url}
+                height={210}
+                width="100%"
+                onReady={() => setLoading(false)}
+            />
+        </View>
+        <View className="flex-row justify-start mt-1">
+            <Icon name="star" type="ionicon" color="#dbe10b" className="ml-4"/>
+            <Text className="text-gray-300 font-bold text-2x1 mb-2">{content.rate}</Text>
         </View>
     </ScrollView>
   )
